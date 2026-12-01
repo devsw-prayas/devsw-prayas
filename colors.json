@@ -1,8 +1,8 @@
 {
   "slots": {
     "SpectraRenderer": 3,
-    "Corium": 1,
     "Helios-Toolchain": 2,
+    "Corium": 1,
     "Spectra": 0
   }
 }
