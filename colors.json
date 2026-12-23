@@ -1,8 +1,8 @@
 {
   "slots": {
     "Helios-Toolchain": 2,
-    "SpectraRenderer": 3,
     "Spectra-Tests": 1,
+    "SpectraRenderer": 3,
     "Spectra": 0
   }
 }
